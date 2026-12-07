@@ -1,5 +1,5 @@
 window.ATLAS_STATUS = {
-  "updatedAt": "2026-11-30T11:24:43.476Z",
+  "updatedAt": "2026-12-07T11:18:31.552Z",
   "fxSource": "ExchangeRate-API",
   "officialLinksHealthy": 16,
   "officialLinksChecked": 16,
@@ -568,79 +568,79 @@ window.ATLAS_STATUS = {
   "catalogHealth": {
     "iPhone 17e": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.850Z"
     },
     "iPhone 17": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPhone Air": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPhone 16": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "MacBook Neo": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "MacBook Air 13″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "MacBook Air 15″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "MacBook Pro 14″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.228Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "MacBook Pro 16″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iMac 24″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "Mac mini": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "Mac Studio": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPad": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPad mini": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPad Air 11″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPad Air 13″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPad Pro 11″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPad Pro 13″": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "iPhone 16 Plus": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "MacBook Air": {
       "misses": 0,
@@ -656,11 +656,11 @@ window.ATLAS_STATUS = {
     },
     "iPhone Duo": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     },
     "MacBook Pro with PROLED XDR Display": {
       "misses": 0,
-      "lastChecked": "2026-11-30T11:24:24.229Z"
+      "lastChecked": "2026-12-07T11:18:14.851Z"
     }
   },
   "discoveryAdded": 0,
@@ -669,20 +669,20 @@ window.ATLAS_STATUS = {
   "discoveryPages": 20,
   "fx": {
     "USD": 1,
-    "CNY": 6.663913,
-    "HKD": 7.828584,
-    "JPY": 159.541396,
-    "KRW": 1334.281525,
-    "SGD": 1.29066,
-    "THB": 33.921018,
-    "MYR": 4.122247,
-    "TWD": 32.964764,
-    "VND": 25828.817019,
-    "AUD": 1.504784,
+    "CNY": 6.674023,
+    "HKD": 7.833361,
+    "JPY": 160.72343,
+    "KRW": 1317.635207,
+    "SGD": 1.295633,
+    "THB": 33.994279,
+    "MYR": 4.187822,
+    "TWD": 33.025446,
+    "VND": 26063.174101,
+    "AUD": 1.519025,
     "AED": 3.6725,
-    "CHF": 0.83653,
-    "EUR": 0.914315,
-    "CAD": 1.425061,
-    "GBP": 0.763443
+    "CHF": 0.852943,
+    "EUR": 0.924166,
+    "CAD": 1.423113,
+    "GBP": 0.770316
   }
 };
